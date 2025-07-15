@@ -43,3 +43,17 @@
  [Compiling Ellekit](Ellekit#compiling-ellekit)	
 
  [Installing Ellekit](Ellekit#installing-ellekit)
+
+# [Appsync](Appsync)
+
+ [Compiling Appsync](Appsync#compiling-appsync)	
+
+ [Installing Appsync](Appsync#installing-appsync)
+
+# [Optional Tweaks](Optional-Tweaks)
+
+ [Mounting `/` as r/w on boot](Optional-Tweaks#mounting--as-rw-on-boot)	
+
+ [Removing update notifications](Optional-Tweaks#removing-update-notifications)
+
+ [Installing tccplus](Optional-Tweaks#installing-tccplus)
