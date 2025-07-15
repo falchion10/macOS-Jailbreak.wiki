@@ -256,7 +256,7 @@ sudo apt full-upgrade
 sudo apt install ldid
 ```
 
-### Using ldid on dyld
+## Using ldid on dyld
 
 Now that you have ldid installed you will need to use iy on dyld:
 
