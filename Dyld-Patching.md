@@ -93,7 +93,7 @@ Find this pattern:
 ```asm
 00006488  e00400f0   adrp    x0, 0xa5000
 0000648c  00203c91   add     x0, x0, #0xf08  {dyld4::sSyscallDelegate}
-00006490  aea60094   bl      dyld4::SyscallDelegate::internalInstall
+00006490  aea60094   bl      dyld4::SyscallDelegate::internalInstall <-- 🚩 keep note of 00006490 (0x6490)
 00006494  e0000034   cbz     w0, 0x64b0
 
 00006498  a0035bf8   ldur    x0, [x29, #-0x50 {var_60}]
@@ -136,7 +136,7 @@ Find this pattern:
 ```asm
 00008118  00050090   adrp    x0, 0xa8000
 0000811c  00201191   add     x0, x0, #0x448  {dyld4::sSyscallDelegate}
-00008120  0ba80094   bl      dyld4::SyscallDelegate::internalInstall
+00008120  0ba80094   bl      dyld4::SyscallDelegate::internalInstall <-- 🚩 keep note of 00008120 (0x8120)
 00008124  e0000034   cbz     w0, 0x8140
 
 00008128  a0035af8   ldur    x0, [x29, #-0x60 {var_70}]
