@@ -82,16 +82,6 @@ What this is doing is changing the 6th and 9th line in that sequence of assembly
 
 This will make it so it never gets called. Save changes with cmd+s
 
-Run these two commands to mount the root filesystem as read/write, and to create another backup of dyld:
-
-```
-sudo mount -uw /
-```
-
-```
-sudo cp -v /usr/lib/dyld /usr/lib/dyld.backup
-```
-
 ### 15.4 - 15.6
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
@@ -133,15 +123,7 @@ Next, what you wanna do is right click `bl dyld4::SyscallDelegate::internalInsta
 
 Then you want to type `b .+952`, or whatever your decimal number is, it will be different depending on OS versions. This one was done with macOS 15.5.
 
-Run these two commands to mount the root filesystem as read/write, and to create another backup of dyld:
-
-```
-sudo mount -uw /
-```
-
-```
-sudo cp -v /usr/lib/dyld /usr/lib/dyld.backup
-```
+Save changes with cmd+s
 
 ### 26.0 and above
 
@@ -196,15 +178,7 @@ Next, what you wanna do is right click `bl dyld4::SyscallDelegate::internalInsta
 
 Then you want to type `b .+996`, or whatever your decimal number is, it will be different depending on OS versions. This one was done with macOS 26.0b3.
 
-Run these two commands to mount the root filesystem as read/write, and to create another backup of dyld:
-
-```
-sudo mount -uw /
-```
-
-```
-sudo cp -v /usr/lib/dyld /usr/lib/dyld.backup
-```
+Save changes with cmd+s
 
 ## Installing ldid
 
@@ -261,6 +235,16 @@ sudo apt install ldid
 ```
 
 ## Using ldid on dyld
+
+First we need to mount `/` as r/w and make a backup of dyld:
+
+```
+sudo mount -uw /
+```
+
+```
+sudo cp -v /usr/lib/dyld /usr/lib/dyld.backup
+```
 
 Now that you have ldid installed you will need to use it on dyld:
 
