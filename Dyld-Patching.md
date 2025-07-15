@@ -10,7 +10,7 @@ Copy dyld into our workspace and create a backup:
 cp -v /usr/lib/dyld ./dyld && cp -v dyld dyld.backup
 ```
 
-The patches for dyld are:
+The sources for dyld patches are:
 
 [Dopamine's Patch](https://github.com/opa334/Dopamine/blob/2.x/BaseBin/libjailbreak/src/basebin_gen.m#L7)
 
@@ -20,7 +20,7 @@ The patches for dyld are:
 
 [palera1n's DYLD_IN_CACHE Patch](https://github.com/palera1n/jbinit/blob/ba9d8a12ba5f96b758ff98d41e9f577548d285d6/src/fakedyld/patch_dyld/patcher.c#L64) (for macOS 26.0 and above)
 
-## Dopamine's dyld Patch
+# Dopamine's dyld Patch
 
 You'll need a reverse engineering tool for these next patches. I personally use Binary Ninja but you can use something like IDA Pro as well. I know you need the paid version of Binary Ninja to open arm64e slices, not sure about IDA Pro. Get it however you like, you can pay for it, or aquire through other means I won't get into here.
 
@@ -44,11 +44,11 @@ After finding the symbol right click it, select `Patch`, then `Assemble` and the
 mov x0, 0xdf; ret
 ```
 
-## palera1n's dyld Patches
+# palera1n's dyld Patches
 
 There are different patches ranging from different macOS versions. Skip to the section for your macOS version using the sidebar.
 
-### 15.3.2 and below
+## 15.3.2 and below
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
@@ -82,7 +82,7 @@ What this is doing is changing the 6th and 9th line in that sequence of assembly
 
 This will make it so it never gets called. Save changes with cmd+s
 
-### 15.4 - 15.6
+## 15.4 - 15.6
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
@@ -125,7 +125,7 @@ Then you want to type `b .+952`, or whatever your decimal number is, it will be 
 
 Save changes with cmd+s
 
-### 26.0 and above
+## 26.0 and above
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
@@ -180,7 +180,7 @@ Then you want to type `b .+996`, or whatever your decimal number is, it will be 
 
 Save changes with cmd+s
 
-## Installing ldid
+# Installing ldid
 
 ### From Homebrew 
 
@@ -234,7 +234,7 @@ sudo apt full-upgrade
 sudo apt install ldid
 ```
 
-## Using ldid on dyld
+# Using ldid on dyld
 
 First we need to mount `/` as r/w and make a backup of dyld:
 
