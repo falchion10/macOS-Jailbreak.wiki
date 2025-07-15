@@ -57,3 +57,5 @@
  [Removing update notifications](Optional-Tweaks#removing-update-notifications)
 
  [Installing tccplus](Optional-Tweaks#installing-tccplus)
+
+# [Credits](Credits)
