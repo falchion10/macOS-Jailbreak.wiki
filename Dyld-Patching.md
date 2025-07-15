@@ -20,7 +20,7 @@ The patches for dyld are:
 
 [palera1n's DYLD_IN_CACHE Patch](https://github.com/palera1n/jbinit/blob/ba9d8a12ba5f96b758ff98d41e9f577548d285d6/src/fakedyld/patch_dyld/patcher.c#L64) (for macOS 26.0 and above)
 
-## Dopamine's Patch
+## Dopamine's dyld Patch
 
 You'll need a reverse engineering tool for these next patches. I personally use Binary Ninja but you can use something like IDA Pro as well. I know you need the paid version of Binary Ninja to open arm64e slices, not sure about IDA Pro. Get it however you like, you can pay for it, or aquire through other means I won't get into here.
 
@@ -44,7 +44,7 @@ After finding the symbol right click it, select `Patch`, then `Assemble` and the
 mov x0, 0xdf; ret
 ```
 
-## palera1n's DYLD_IN_CACHE Patch (for macOS 15.3.2 and below)
+## palera1n's dyld Patch (macOS 15.3.2-)
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
@@ -88,7 +88,7 @@ sudo mount -uw /
 sudo cp -v /usr/lib/dyld /usr/lib/dyld.backup
 ```
 
-## palera1n's DYLD_IN_CACHE Patch (for macOS 15.4 - 15.6)
+## palera1n's dyld Patch (macOS 15.4 - 15.6)
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
@@ -139,7 +139,7 @@ sudo mount -uw /
 sudo cp -v /usr/lib/dyld /usr/lib/dyld.backup
 ```
 
-## palera1n's DYLD_IN_CACHE Patch (for macOS 26.0 and above)
+## palera1n's dyld Patch (macOS 26.0+)
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
