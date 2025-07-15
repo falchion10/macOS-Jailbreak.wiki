@@ -1,4 +1,4 @@
-## Compiling [img4](https://github.com/xerub/img4lib)
+# Compiling [img4](https://github.com/xerub/img4lib)
 
 First, we will need to do two kernel patches, a trustcache patch, along with a file system read/write patch.
 
@@ -40,7 +40,7 @@ make
 
 You will now have a binary of `img4`, I recommend moving it to `/usr/local/bin`
 
-## Using img4
+# Using img4
 
 To keep things organized I'm going to be creating a folder named Jailbreak in my home directory:
 
@@ -60,7 +60,7 @@ Copy the extracted kernelcache to a new file, allowing us to create a patched ve
 cp -v kcache.raw.backup kcache.trust
 ```
 
-## Trustcache Patch
+# Trustcache Patch
 
 We will be using Radare2, a reverse engineering tool, for the first patch, install it using homebrew:
 
@@ -97,7 +97,7 @@ mov x0, 1; cbz x2, .+0x8; str x0, [x2]; ret
 
 Press `return` to save the changes and press `q` to exit assembler mode, then press `q` and `return` again to exit Radare2.
 
-## Read/Write RootFS Patch
+# Read/Write RootFS Patch
 
 Now we need to apply the read/write rootfs patch. Use KPlooshFinder to apply this patch. I recommend moving the binary to `/usr/local/bin`.
 
@@ -107,7 +107,7 @@ Use KPlooshFinder on our patched kernel to apply the second patch:
 KPlooshFinder kcache.trust kcache.trustrw
 ```
 
-## Reducing Security
+# Reducing Security
 
 We will now need to boot into 1 True Recovery (1TR). To enter 1TR shut down your Mac, do not press restart. Once your Mac is off press and hold down the power button, you will see `Continue holding for startup options...`. Keep holding down the power button until you see `Loading startup options...`, at this point you can stop holding the button down.
 
@@ -127,7 +127,7 @@ Disable SSV:
 csrutil authenticated-root disable
 ```
 
-## Installing the Kernel
+# Installing the Kernel
 
 Install Kernel:
 
