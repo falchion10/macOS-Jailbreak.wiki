@@ -1,6 +1,6 @@
 These tweaks are optional, but can be useful. 
 
-## Mounting root as read/write on boot
+## Mounting `/` as read/write on boot
 
 By default the root filesystem is not mounted as r/w when starting macOS. This can be an issue if you frequently work within protected folders.
 
