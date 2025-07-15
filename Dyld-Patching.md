@@ -1,3 +1,13 @@
+The sources for dyld patches are:
+
+[Dopamine's Patch](https://github.com/opa334/Dopamine/blob/2.x/BaseBin/libjailbreak/src/basebin_gen.m#L7)
+
+[palera1n's DYLD_IN_CACHE Patch](https://github.com/palera1n/jbinit/blob/c1015df65dad3704ace43feb6ebc310542c60422/src/fakedyld/patch_dyld/patcher.c#L51) (for macOS 15.3.2 and below)
+
+[palera1n's DYLD_IN_CACHE Patch](https://github.com/palera1n/jbinit/blob/ba9d8a12ba5f96b758ff98d41e9f577548d285d6/src/fakedyld/patch_dyld/patcher.c#L64) (for macOS 15.4 - 15.6)
+
+[palera1n's DYLD_IN_CACHE Patch](https://github.com/palera1n/jbinit/blob/ba9d8a12ba5f96b758ff98d41e9f577548d285d6/src/fakedyld/patch_dyld/patcher.c#L64) (for macOS 26.0 and above)
+
 We will now begin patching dyld. I'm going to stay organized and keep these files in a different directory:
 
 ```
@@ -9,16 +19,6 @@ Copy dyld into our workspace and create a backup:
 ```
 cp -v /usr/lib/dyld ./dyld && cp -v dyld dyld.backup
 ```
-
-The sources for dyld patches are:
-
-[Dopamine's Patch](https://github.com/opa334/Dopamine/blob/2.x/BaseBin/libjailbreak/src/basebin_gen.m#L7)
-
-[palera1n's DYLD_IN_CACHE Patch](https://github.com/palera1n/jbinit/blob/c1015df65dad3704ace43feb6ebc310542c60422/src/fakedyld/patch_dyld/patcher.c#L51) (for macOS 15.3.2 and below)
-
-[palera1n's DYLD_IN_CACHE Patch](https://github.com/palera1n/jbinit/blob/ba9d8a12ba5f96b758ff98d41e9f577548d285d6/src/fakedyld/patch_dyld/patcher.c#L64) (for macOS 15.4 - 15.6)
-
-[palera1n's DYLD_IN_CACHE Patch](https://github.com/palera1n/jbinit/blob/ba9d8a12ba5f96b758ff98d41e9f577548d285d6/src/fakedyld/patch_dyld/patcher.c#L64) (for macOS 26.0 and above)
 
 # Dopamine's dyld Patch
 
