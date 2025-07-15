@@ -1,4 +1,4 @@
-Welcome to the macOS-Jailbreak wiki! This is basically just a more concise guide with everything laid out in different sections to avoid confusion. I haven't finished moving everything over yet so for now just check the README.
+Welcome to the macOS-Jailbreak wiki! This is basically just a more concise guide with everything laid out in different sections to avoid confusion.
 
 Tutorial on how to jailbreak Apple Silicon Macs
 
