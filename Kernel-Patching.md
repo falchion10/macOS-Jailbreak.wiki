@@ -1,5 +1,3 @@
-# Kernel Patches
-
 ## Compiling [img4](https://github.com/xerub/img4lib)
 
 First, we will need to do two kernel patches, a trustcache patch, along with a file system read/write patch.
