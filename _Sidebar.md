@@ -5,7 +5,7 @@
 
 # [Kernel Patching](Kernel-Patching)
 
- [Compiling img4](compiling-img4)
+ [Compiling img4](Kernel-Patching#compiling-img4)
 
  [Using im4](using-img4)	
 
