@@ -1,5 +1,5 @@
 # macOS Jailbreak
-### [Home](home)	 
+# [Home](home)	 
 
  [Updating macOS](home#updating-macos)	
 
