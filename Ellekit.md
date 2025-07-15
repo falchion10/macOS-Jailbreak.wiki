@@ -1,4 +1,4 @@
-## Compiling [Ellekit](https://github.com/tealbathingsuit/ellekit)
+# Compiling [Ellekit](https://github.com/tealbathingsuit/ellekit)
 
 Ellekit is the tweak injection platform we will be using for certain tweaks, such as AppSync.
 
@@ -12,7 +12,7 @@ git clone https://github.com/tealbathingsuit/ellekit
 MAC=1 make
 ```
 
-## Installing Ellekit
+# Installing Ellekit
 
 There should be a tar file in the packages folder inside the repo. Rename the file to `ellekit.tar` then run this command (you might get an error about timestamps, ignore it):
 
