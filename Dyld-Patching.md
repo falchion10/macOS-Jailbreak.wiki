@@ -262,7 +262,7 @@ sudo apt install ldid
 
 ## Using ldid on dyld
 
-Now that you have ldid installed you will need to use iy on dyld:
+Now that you have ldid installed you will need to use it on dyld:
 
 ```
 ldid -S dyld -Icom.apple.darwin.ignition
