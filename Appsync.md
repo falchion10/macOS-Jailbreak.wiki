@@ -1,4 +1,4 @@
-## Compiling [AppSync](https://github.com/akemin-dayo/AppSync)
+# Compiling [AppSync](https://github.com/akemin-dayo/AppSync)
 
 To setup Theos for macOS you need to move this directory, move it back after you've successfully compiled AppSync:
 
@@ -12,7 +12,7 @@ mv $THEOS/vendor/include/{IOKit_iOS,IOKit}
 
 You'll need to compile appsync for macOS (add macosx to the CydiaSubstrate, otherwise it wont link). You only need the installd dylib and the plist included with it
 
-## Installing AppSync
+# Installing AppSync
 
 Move `AppSyncUnified-installd.dylib` and `AppSyncUnified-installd.plist` to `/Library/TweakInject`
 
