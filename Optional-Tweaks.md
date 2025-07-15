@@ -1,6 +1,6 @@
 These tweaks are optional, but can be useful. 
 
-## Mounting `/` as r/w on boot
+# Mounting `/` as r/w on boot
 
 By default the root filesystem is not mounted as r/w when starting macOS. This can be an issue if you frequently work within protected folders.
 
@@ -20,7 +20,7 @@ sudo chown root:wheel /Library/LaunchDaemons/com.nathan.mount.plist
 reboot
 ```
 
-## Removing update notifications
+# Removing update notifications
 
 ```
 sudo mv /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Resources/SoftwareUpdateNotificationManager.app.backup
@@ -35,7 +35,7 @@ sudo mv /System/Library/PrivateFrameworks/SoftwareUpdate.framework/Versions/A/Re
 If you aren't on the latest version of macOS and hate seeing the little notification that pops up every day or so telling you to update to the newest version, this patch will fix that.
 
 
-## Installing [tccplus](https://github.com/jslegendre/tccplus)
+# Installing [tccplus](https://github.com/jslegendre/tccplus)
 
 By default, whenever you disable SIP applications can no longer request permissions for things such as the microphone, camera, etc. We can use tccplus to manually grant apps permissions.
 Compile tccplus from source, or use the given binary and place it in `/usr/local/bin`. Read the docs on how it works. I have created two shell scripts that allow you to easily grant permissions to apps by just dragging the app's .app file from /Applications to a terminal window. Add these two scripts to your `.zshrc`.
