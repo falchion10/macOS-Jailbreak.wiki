@@ -17,14 +17,26 @@
 
  [Installing the Kernel](Kernel-Patching#installing-the-kernel)
 
-# Running a test	
- [Local test](Local-test)	
+# [Dyld Patching](Dyld-Patching)
+	
+ [Dopamine's dyld Patch](Dyld-Patching#dopamines-dyld-patch)	
 
- [Remote test](Remote-test)	
+ [palera1n's dyld Patches](Dyld-Patching#palera1ns-dyld-patches)	
 
- [Pooling tests](Pooling-tests)	
+ * [15.3.2 and below](Dyld-Patching#1532-and-below)	
 
- [Sample rate](Sample-rate)	
+ * [15.4 - 15.6](Dyld-Patching#154---156)	
+
+ * [26.0 and above](Dyld-Patching#260-and-above)
+
+ [Installing ldid](Dyld-Patching#installing-ldid)
+
+ * [From Homebrew](Dyld-Patching#from-homebrew)
+
+ * [From Procursus](Dyld-Patching#from-procursus)
+
+ [Using ldid on dyld](Dyld-Patching#using-ldid-on-dyld)
+
 
 # Other	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
