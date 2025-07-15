@@ -121,7 +121,7 @@ Keep note of the `cbz w22` address at the end of the pattern.
 
 This address is where you will need to branch at where you see `bl dyld4::SyscallDelegate::internalInstall`.
 
-Essentially what we'll be doing is replacing `bl dyld4::SyscallDelegate::internalInstall` with `b 0x8504`.
+Essentially what we'll be doing is replacing `bl dyld4::SyscallDelegate::internalInstall` with `b 0x6848`.
 
 To do this we need to calculate an offset. We need to subtract the address of the `bl dyld4::SyscallDelegate::internalInstall` from our `cbz w22` address. 
 
