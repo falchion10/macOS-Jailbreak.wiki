@@ -44,7 +44,7 @@ After finding the symbol right click it, select `Patch`, then `Assemble` and the
 mov x0, 0xdf; ret
 ```
 
-## palera1n's dyld Patch (macOS 15.3.2-)
+## palera1n's dyld Patch (15.3.2-)
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
@@ -88,7 +88,7 @@ sudo mount -uw /
 sudo cp -v /usr/lib/dyld /usr/lib/dyld.backup
 ```
 
-## palera1n's dyld Patch (macOS 15.4 - 15.6)
+## palera1n's dyld Patch (15.4 - 15.6)
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
@@ -139,7 +139,7 @@ sudo mount -uw /
 sudo cp -v /usr/lib/dyld /usr/lib/dyld.backup
 ```
 
-## palera1n's dyld Patch (macOS 26.0+)
+## palera1n's dyld Patch (26.0+)
 
 Search `DYLD_IN_CACHE` Find Type: Text (Disassembly)
 
