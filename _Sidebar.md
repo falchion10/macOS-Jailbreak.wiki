@@ -38,7 +38,8 @@
  [Using ldid on dyld](Dyld-Patching#using-ldid-on-dyld)
 
 
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
+# [Ellekit](Ellekit)
 
- [Troubleshooting](Troubleshooting)
+ [Compiling Ellekit](Ellekit#compiling-ellekit)	
+
+ [Installing Ellekit](Ellekit#installing-ellekit)
