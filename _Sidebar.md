@@ -56,6 +56,8 @@
 
  [Mounting `/` as r/w on boot](Optional-Tweaks#mounting--as-rw-on-boot)	
 
+ [Add Launchpad & Disable Solarium](Optional-Tweaks#adding-launchpad--disabling-liquid-glass)
+
  [Removing update notifications](Optional-Tweaks#removing-update-notifications)
 
  [Installing tccplus](Optional-Tweaks#installing-tccplus)
