@@ -108,7 +108,7 @@ KPlooshFinder kcache.trust kcache.trustrw
 ```
 
 # FileVault Patch
-If you really want to use FileVault with all of these modifications it is now possible if you follow [this](https://github.com/nfzerox/launchbad-revived/issues/3) guide. I may incorporate the steps here and give credit eventually... 
+If you really want to use FileVault with all of these modifications it is now possible if you follow [this](https://gist.github.com/abitofzoe/8ba21beaff81254e284d474cc85c109d#kernel-patching-to-force-enable-filevault) guide. I may incorporate the steps here and give credit eventually... 
 
 # Reducing Security
 
