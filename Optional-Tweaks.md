@@ -20,6 +20,10 @@ sudo chown root:wheel /Library/LaunchDaemons/com.nathan.mount.plist
 reboot
 ```
 
+# Adding Launchpad & Disabling Liquid Glass
+
+In macOS 26 Apple decided to remove Launchpad and replace it with the Apps menu. You can add Launchpad back as well as fully disable Solarium (Liquid Glass) with [this](https://github.com/nfzerox/launchbad-revived) guide.
+
 # Removing update notifications
 
 ```
