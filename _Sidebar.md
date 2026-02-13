@@ -13,6 +13,8 @@
 
  [Read/Write RootFS Patch](Kernel-Patching#readwrite-rootfs-patch)
 
+ [FileVault Patch](Kernel-Patching#filevault-patch) (New)
+
  [Reducing Security](Kernel-Patching#reducing-security)
 
  [Installing the Kernel](Kernel-Patching#installing-the-kernel)
