@@ -107,6 +107,9 @@ Use KPlooshFinder on our patched kernel to apply the second patch:
 KPlooshFinder kcache.trust kcache.trustrw
 ```
 
+# FileVault Patch
+If you really want to use FileVault with all of these modifications it is now possible if you follow [this](https://github.com/nfzerox/launchbad-revived/issues/3) guide. I may incorporate the steps here and give credit eventually... 
+
 # Reducing Security
 
 We will now need to boot into 1 True Recovery (1TR). To enter 1TR shut down your Mac, do not press restart. Once your Mac is off press and hold down the power button, you will see `Continue holding for startup options...`. Keep holding down the power button until you see `Loading startup options...`, at this point you can stop holding the button down.
