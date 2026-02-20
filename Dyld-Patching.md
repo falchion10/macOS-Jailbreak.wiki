@@ -174,7 +174,7 @@ If you do the subtraction, then convert to decimal you will get that `8504 - 812
 
 Next, what you wanna do is right click `bl dyld4::SyscallDelegate::internalInstall`, then select `Patch` then `Assemble`.
 
-Then you want to type `b .+996`, or whatever your decimal number is, it will be different depending on OS versions. This one was done with macOS 26.0b3.
+Then you want to type `b .+996`, or whatever your decimal number is, it will be different depending on OS versions. This one was done with macOS 26.0b3. It appears that in macOS 26.4b1+ it is now `b .+1000`. I would still recommend manually checking each version instead of just using the numbers here though.
 
 Save changes with cmd+s
 
